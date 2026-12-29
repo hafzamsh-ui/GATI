@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081329">
+<title>GATI | Gold AI Trading Intelligence</title>
+<style>
+:root{--bg:#071226;--panel:#101f39;--panel2:#142744;--line:#263b5d;--gold:#e8bd64;--muted:#9aacc7;--text:#f4f7fc;--green:#36d69a;--red:#ff6878;--yellow:#f5d36d}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#071226,#0b1730 55%,#101c36);color:var(--text);font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{max-width:980px;margin:auto;padding:18px 14px 38px}.top{display:flex;align-items:center;gap:12px;padding:8px 2px 18px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#f3d58b,#a87829);display:grid;place-items:center;color:#111d32;font-weight:900;font-size:20px}.brand{flex:1}.brand h1{margin:0;color:var(--gold);font-size:23px;letter-spacing:1.8px}.brand p{margin:3px 0 0;color:var(--muted);font-size:10px;letter-spacing:1.1px}.pill{border:1px solid #385276;color:#c9d6e9;border-radius:30px;padding:7px 10px;font-size:10px}
+h2{font-size:13px;letter-spacing:1px;color:var(--gold);margin:0 0 12px}.sub{color:var(--muted);font-size:11px}.hero{border:1px solid #33496b;background:linear-gradient(130deg,#13294a,#0d1b34);border-radius:18px;padding:17px;margin-bottom:14px}.herohead{display:flex;justify-content:space-between;align-items:center;gap:10px}.hero h3{font-size:24px;margin:4px 0;color:#fff}.status{font-weight:800;color:var(--yellow);background:#40391f;padding:8px 12px;border-radius:10px;font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:13px;min-width:0}.k{font-size:10px;color:var(--muted);letter-spacing:.7px}.v{font-size:19px;font-weight:750;margin-top:7px}.gold{color:var(--gold)}.green{color:var(--green)}.red{color:var(--red)}.yellow{color:var(--yellow)}
+.section{margin:18px 0}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px}table{border-collapse:collapse;width:100%;min-width:560px;background:#0e1c34}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid #203451;font-size:11px}th{color:var(--gold);background:#142744;letter-spacing:.6px}td{color:#e1e9f5}tr:last-child td{border-bottom:0}.tag{display:inline-block;border-radius:20px;padding:4px 7px;font-size:9px;font-weight:800;background:#25354d}.tag.buy{color:var(--green);background:#123c35}.tag.sell{color:var(--red);background:#472632}.tag.wait{color:var(--yellow);background:#423b24}
+.scenarios{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.scenario{border:1px solid var(--line);border-radius:13px;padding:13px;background:#0f1e36}.scenario h3{font-size:12px;margin:0 0 10px}.levels{display:grid;grid-template-columns:1fr 1fr;gap:8px}.levels div{background:#152945;padding:8px;border-radius:8px}.levels small{display:block;color:var(--muted);font-size:9px}.levels b{display:block;margin-top:4px;font-size:12px}
+.note{border:1px solid #695b32;background:#302b1c;color:#e8d89f;padding:12px;border-radius:12px;font-size:11px;line-height:1.55}.chart{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0b172a}.charthead{padding:12px 13px;color:var(--gold);font-weight:700}.chart iframe{width:100%;height:360px;border:0;display:block}
+.footer{text-align:center;color:#7588a6;font-size:10px;padding:22px 5px 4px;line-height:1.6}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}.scenarios{grid-template-columns:repeat(4,1fr)}.wrap{padding-top:28px}.chart iframe{height:480px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="logo">G</div>
+ <div class="brand"><h1>GATI</h1><p>GOLD AI TRADING INTELLIGENCE</p></div>
+ <div class="pill">PROTOTYPE V1.0</div>
+</header>
+
+<section class="hero">
+ <div class="herohead"><div><div class="k">DAILY GOLD FORECAST · XAUUSD</div><h3>Market Overview</h3><div class="sub" id="today">Paparan demo · Malaysia time</div></div><div class="status">WAIT / DEMO</div></div>
+ <div class="grid">
+  <div class="card"><div class="k">MARKET BIAS</div><div class="v gold">WAIT</div><div class="sub">Belum ada data live</div></div>
+  <div class="card"><div class="k">CURRENT PRICE</div><div class="v">—</div><div class="sub">Sambungan harga belum dibuat</div></div>
+  <div class="card"><div class="k">H1 / H4 TREND</div><div class="v yellow">PENDING</div><div class="sub">Menunggu sumber data</div></div>
+  <div class="card"><div class="k">TRADE SETUP</div><div class="v">NO TRADE</div><div class="sub">Demo sahaja</div></div>
+ </div>
+</section>
+
+<section class="section">
+ <h2>KEY PRICE ZONES</h2>
+ <div class="grid">
+  <div class="card"><div class="k">WEEKLY RESISTANCE</div><div class="v red">—</div><div class="sub">Belum dikira</div></div>
+  <div class="card"><div class="k">DAILY RESISTANCE</div><div class="v red">—</div><div class="sub">Belum dikira</div></div>
+  <div class="card"><div class="k">DAILY SUPPORT</div><div class="v green">—</div><div class="sub">Belum dikira</div></div>
+  <div class="card"><div class="k">WEEKLY SUPPORT</div><div class="v green">—</div><div class="sub">Belum dikira</div></div>
+ </div>
+</section>
+
+<section class="section">
+ <h2>WEEKLY FORECAST</h2>
+ <div class="tablewrap"><table>
+ <thead><tr><th>DAY</th><th>ASIA</th><th>LONDON</th><th>NEW YORK</th><th>DAILY FOCUS</th></tr></thead>
+ <tbody>
+ <tr><td>MONDAY</td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td>Menunggu analisis</td></tr>
+ <tr><td>TUESDAY</td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td>Menunggu analisis</td></tr>
+ <tr><td>WEDNESDAY</td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td>Semak berita ekonomi</td></tr>
+ <tr><td>THURSDAY</td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td>Menunggu analisis</td></tr>
+ <tr><td>FRIDAY</td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td><span class="tag wait">WAIT</span></td><td>Semak penutupan minggu</td></tr>
+ </tbody></table></div>
+</section>
+
+<section class="section">
+ <h2>TRADING SCENARIOS · A1 / A2 / B1 / B2</h2>
+ <div class="scenarios">
+  <div class="scenario"><h3 class="red">A1 · SELL H1</h3><div class="levels"><div><small>ENTRY</small><b>—</b></div><div><small>STOP LOSS</small><b>—</b></div><div><small>TP1</small><b>—</b></div><div><small>TP2</small><b>—</b></div></div></div>
+  <div class="scenario"><h3 class="red">A2 · SELL H4</h3><div class="levels"><div><small>ENTRY</small><b>—</b></div><div><small>STOP LOSS</small><b>—</b></div><div><small>TP1</small><b>—</b></div><div><small>TP2</small><b>—</b></div></div></div>
+  <div class="scenario"><h3 class="green">B1 · BUY H1</h3><div class="levels"><div><small>ENTRY</small><b>—</b></div><div><small>STOP LOSS</small><b>—</b></div><div><small>TP1</small><b>—</b></div><div><small>TP2</small><b>—</b></div></div></div>
+  <div class="scenario"><h3 class="green">B2 · BUY H4</h3><div class="levels"><div><small>ENTRY</small><b>—</b></div><div><small>STOP LOSS</small><b>—</b></div><div><small>TP1</small><b>—</b></div><div><small>TP2</small><b>—</b></div></div></div>
+ </div>
+</section>
+
+<section class="section">
+ <h2>LIVE CHART · TRADINGVIEW</h2>
+ <div class="chart"><div class="charthead">XAUUSD · OANDA</div>
+ <iframe title="TradingView XAUUSD chart" src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_gati&symbol=OANDA%3AXAUUSD&interval=60&hidesidetoolbar=1&symboledit=1&saveimage=0&toolbarbg=071226&theme=dark&style=1&timezone=Asia%2FKuala_Lumpur&withdateranges=1&hideideas=1&studies=[]" allowtransparency="true" scrolling="no"></iframe></div>
+</section>
+
+<div class="note"><b>NOTA PENTING:</b> Ini prototaip reka bentuk. Ruang harga, bias, support/resistance dan scenario masih kosong kerana belum disambungkan kepada feed harga atau enjin analisis. Jangan gunakan paparan ini sebagai signal trading. Semua keputusan perlu disahkan pada carta dan diurus dengan risiko yang sesuai.</div>
+<footer class="footer">GATI · GOLD AI TRADING INTELLIGENCE<br>Prototype for personal learning · Not financial advice</footer>
+</div>
+<script>
+document.getElementById('today').textContent = new Intl.DateTimeFormat('ms-MY',{dateStyle:'full',timeStyle:'short',timeZone:'Asia/Kuala_Lumpur'}).format(new Date())+' · Malaysia time';
+</script>
+</body>
+</html>
